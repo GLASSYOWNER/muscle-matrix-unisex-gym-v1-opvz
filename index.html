@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<!-- V1: Refined White Minimal 3D | AI Website Factory -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muscle Matrix Elite Fitness Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@300..900&family=Manrope:wght@300..900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{heading:['Syne','serif'],body:['Manrope','sans-serif']},colors:{primary:'#0D1B2A',accent:'#F9A602'}}}}</script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --primary:#0D1B2A;
+      --accent:#F9A602;
+      --bg:#ffffff;
+      --surface:#f7f8fa;
+      --text:#0d0d0d;
+      --muted:#6b7280;
+      --border:#e5e7eb;
+      --shadow-sm:0 1px 8px rgba(0,0,0,0.05);
+      --shadow-md:0 4px 24px rgba(0,0,0,0.08);
+      --shadow-lg:0 12px 48px rgba(0,0,0,0.12);
+      --shadow-3d:0 20px 60px rgba(0,0,0,0.15);
+      --r-md:16px;
+      --r-lg:24px;
+      --r-xl:32px;
+    }
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes scaleIn{from{opacity:0;transform:scale(0.9)}to{opacity:1;transform:scale(1)}}
+    @keyframes morphBlob{0%,100%{border-radius:60% 40% 30% 70%/60% 30% 70% 40%}50%{border-radius:30% 60% 70% 40%/50% 60% 30% 60%}}
+    @keyframes pulseRing{0%{transform:scale(1);opacity:0.8}100%{transform:scale(2);opacity:0}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes gradientShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    @keyframes slideRight{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes bounceDown{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+    @keyframes confetti{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(300px) rotate(720deg);opacity:0}}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity 600ms ease,transform 600ms ease}
+    .reveal.visible{opacity:1;transform:none}
+    .faq-item .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .faq-item.open .faq-a{max-height:200px}
+    .faq-item.open .faq-icon{transform:rotate(180deg)}
+    .gallery-img{cursor:pointer}
+    .noise::before{content:"";position:absolute;inset:0;background:url('data:image/svg+xml,%3Csvg width="100" height="100" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noise"%3E%3CfeTurbulence baseFrequency="0.8"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noise)" opacity="0.05"/%3E%3C/svg%3E")}
+  </style>
+</head>
+<body class="font-body text-gray-900 bg-[var(--bg)]">
+  <!-- ANNOUNCEMENT BAR -->
+  <div id="announce" class="fixed top-0 left-0 right-0 h-[40px] z-50 bg-primary text-white text-center text-sm flex items-center justify-center">
+    <span class="shimmer bg-gradient-to-r from-transparent via-white/20 to-transparent bg-[length:200%_100%] animate-shimmer absolute inset-0"></span>
+    <span class="relative z-10">⚡ Only 7 spots left for June EMG Strength Mapping—claim WhatsApp reply in 60 min to lock zero-enrolment fee.</span>
+    <button id="closeAnnounce" class="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-accent transition"><i data-lucide="x" class="w-4 h-4"></i></button>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="sticky top-[40px] z-40 bg-white/90 backdrop-blur-xl transition-shadow">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
+      <div class="font-heading font-black text-2xl text-primary tracking-tight">MUSCLE MATRIX</div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#services" class="nav-link hover:text-primary transition relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full">Services</a>
+        <a href="#about" class="nav-link hover:text-primary transition relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full">About</a>
+        <a href="#testimonials" class="nav-link hover:text-primary transition relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full">Testimonials</a>
+        <a href="#gallery" class="nav-link hover:text-primary transition relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full">Gallery</a>
+        <a href="#contact" class="nav-link hover:text-primary transition relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+      </nav>
+      <a href="https://wa.me/918840230973" target="_blank" class="hidden md:inline-block bg-accent text-white rounded-full px-6 py-2.5 font-bold hover:scale-105 transition">Join Now</a>
+      <button id="menuBtn" class="md:hidden text-primary"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden absolute top-full left-0 right-0 bg-white shadow-md px-6 py-4 space-y-4">
+      <a href="#services" class="block hover:text-primary">Services</a>
+      <a href="#about" class="block hover:text-primary">About</a>
+      <a href="#testimonials" class="block hover:text-primary">Testimonials</a>
+      <a href="#gallery" class="block hover:text-primary">Gallery</a>
+      <a href="#contact" class="block hover:text-primary">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="min-h-screen flex items-center relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-[url('data:image/svg+xml,%3Csvg width="100" height="100" xmlns="http://www.w3.org/2000/svg"%3E%3Cdefs%3E%3Cpattern id="g" width="100" height="100" patternUnits="userSpaceOnUse"%3E%3Cpath d="M100 0H0v100h100z" fill="none"/%3E%3Cpath d="M0 0h100v100H0z" fill="none"/%3E%3Cpath d="M0 0v100M100 0v100" stroke="%23000" stroke-width="1" opacity="0.03"/%3E%3C/pattern%3E%3C/defs%3E%3Crect width="100%25" height="100%25" fill="url(%23g)"/%3E%3C/svg%3E')] opacity-30"></div>
+    <div class="absolute right-0 top-1/2 -translate-y-1/2 w-96 h-96 bg-primary/8 rounded-full animate-morphBlob"></div>
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="fadeUp">
+        <div class="inline-flex items-center gap-2 border border-primary text-primary rounded-full px-4 py-1.5 text-sm mb-6"><i data-lucide="star" class="w-4 h-4"></i>Rated 4.9/5 by 32 members</div>
+        <h1 class="font-heading font-black text-gray-900 leading-[1.05] text-4xl md:text-5xl lg:text-6xl">Awaken the <span class="text-primary">Strongest</span> Version of You</h1>
+        <p class="text-muted mt-4 max-w-lg">Eleiko steel meets hospital-grade analytics so every rep moves the needle—no mirrors, no mirrors, no mirrors.</p>
+        <div class="flex gap-4 mt-8">
+          <a href="https://wa.me/918840230973" target="_blank" class="bg-accent text-white rounded-full px-10 py-4 font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all">Book Free Scan</a>
+          <a href="#services" class="border-2 border-primary text-primary rounded-full px-10 py-4 hover:bg-primary hover:text-white transition-all">Explore Services</a>
+        </div>
+        <div class="mt-10 flex items-center gap-6 divide-x divide-gray-300">
+          <div><span class="font-heading font-black text-primary text-2xl" data-count="1847" data-suffix="">1847</span><p class="text-xs text-muted">Scans Done</p></div>
+          <div class="pl-6"><span class="font-heading font-black text-primary text-2xl" data-count="32" data-suffix="">32</span><p class="text-xs text-muted">Happy Members</p></div>
+          <div class="pl-6"><span class="font-heading font-black text-primary text-2xl" data-count="0" data-suffix="">0</span><p class="text-xs text-muted">Injuries</p></div>
+        </div>
+      </div>
+      <div id="heroImg" class="relative group rounded-2xl overflow-hidden shadow-3d">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e6280a4469?auto=format&fit=crop&w=1920&q=80" alt="Gym" class="w-full h-full object-cover">
+        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm rounded-xl px-4 py-3 flex items-center gap-2 animate-float">
+          <i data-lucide="star" class="w-5 h-5 text-accent"></i>
+          <span class="font-bold text-primary">4.9/5</span>
+          <span class="text-xs text-muted">32 reviews</span>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted animate-bounceDown">
+      <i data-lucide="chevron-down" class="w-7 h-7"></i>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-surface py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest text-primary uppercase text-center reveal">Services</p>
+      <h2 class="font-heading font-bold text-4xl text-center mt-2 reveal">Science-first. Results-always.</h2>
+      <p class="text-muted text-center max-w-xl mx-auto mt-3 reveal">We don’t guess. We measure, map, and master your body with ₹15 lakh of lab-grade tech.</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-12">
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:0ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">🧬</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">Accuracy 99.2%</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">Electromyography Strength Mapping</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">See which muscle fires—and which doesn’t—so we fix imbalances before they stall progress.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:80ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">💨</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">Gold-Standard Lab</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">PNOĒ Metabolic & VO₂max Analysis</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">7-min breath test reveals your true calorie burn and cardio ceiling; programming becomes laser-precise.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:160ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">📊</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">±1% Error</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">InBody 970 3-Comp Scan</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">Segmental fat, muscle & water in 45 s; track thigh vs arm growth without guesswork.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:240ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">⚡</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">30% Faster Gains</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">Velocity-Based Hypertrophy</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">Bar speed dictates load in real time—hit the growth zone every set, avoid junk volume.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:320ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">🔥</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">30-Min Protocol</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">Percussive Lounge + Infrared Sauna</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">Flush lactate, drop cortisol, prep muscles for tomorrow’s session while you recharge today.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+        <div class="tilt-card bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-all transform-gpu reveal" style="animation-delay:400ms">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-2xl">🏋️</div>
+          <span class="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">USAPL Spec</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-4">Semi-Private Olympic Studio</h3>
+          <p class="text-sm text-muted leading-relaxed mt-2">Eleiko platform, 15 mm rubber, chalk bowl—up to 4 lifters, coached eyes every rep.</p>
+          <a href="https://wa.me/918840230973" target="_blank" class="text-sm text-primary font-semibold mt-4 inline-flex items-center gap-1 hover:gap-2 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI CALC -->
+  <section id="calc" class="py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="font-heading font-bold text-4xl text-center">Know Your Body. Transform Your Life.</h2>
+      <div class="mt-8 glass bg-white/70 backdrop-blur-lg rounded-2xl shadow-md p-6 md:p-8">
+        <div class="flex flex-wrap gap-3 mb-6">
+          <button class="tab-btn active:bg-accent active:text-white rounded-full px-5 py-2 font-semibold border border-primary text-primary" data-tab="bmi">BMI Calculator</button>
+          <button class="tab-btn rounded-full px-5 py-2 font-semibold border border-primary text-primary" data-tab="tdee">Calorie Calculator</button>
+          <button class="tab-btn rounded-full px-5 py-2 font-semibold border border-primary text-primary" data-tab="orm">1RM Calculator</button>
+        </div>
+        <div id="tab-bmi" class="tab-content">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+              <label class="block text-sm font-semibold">Height (cm)</label>
+              <input type="range" id="height" min="100" max="220" value="170" class="w-full">
+              <div class="text-right text-sm text-muted"><span id="heightVal">170</span> cm</div>
+              <label class="block text-sm font-semibold">Weight (kg)</label>
+              <input type="range" id="weight" min="30" max="200" value="70" class="w-full">
+              <div class="text-right text-sm text-muted"><span id="weightVal">70</span> kg</label>
+              <label class="block text-sm font-semibold">Age</label>
+              <input type="number" id="age" value="25" class="w-full border rounded-lg px-3 py-2">
+              <div class="flex gap-3">
+                <button id="male" class="gender-btn flex-1 rounded-full py-2 border border-primary text-primary font-semibold active">Male</button>
+                <button id="female" class="gender-btn flex-1 rounded-full py-2 border border-primary text-primary font-semibold">Female</button>
+              </div>
+              <button id="calcBmi" class="mt-4 bg-accent text-white rounded-full px-6 py-2 font-bold">Calculate BMI</button>
+            </div>
+            <div class="text-center">
+              <div class="relative w-48 h-48 mx-auto">
+                <svg viewBox="0 0 100 100" class="w-full h-full"><circle cx="50" cy="50" r="45" fill="none" stroke="#e5e7eb" stroke-width="10"></circle><circle id="bmiArc" cx="50" cy="50" r="45" fill="none" stroke="" stroke-width="10" stroke-dasharray="0 283" stroke-linecap="round" transform="rotate(-90 50 50)"></circle></svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <div id="bmiNum" class="text-4xl font-bold text-primary">--</div>
+                  <div id="bmiCat" class="text-sm mt-1">--</div>
+                </div>
+              </div>
+              <p id="bmiMsg" class="mt-4 text-sm text-muted">Enter details and tap Calculate</p>
+              <a href="https://wa.me/918840230973" target="_blank" id="bmiCta" class="mt-4 inline-block bg-primary text-white rounded-full px-6 py-2 font-semibold hidden">Get My Fitness Plan</a>
+            </div>
+          </div>
+        </div>
+        <div id="tab-tdee" class="tab-content hidden">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+              <label class="block text-sm font-semibold">Height (cm)</label>
+              <input type="range" id="heightT" min="100" max="220" value="170" class="w-full">
+              <div class="text-right text-sm text-muted"><span id="heightTVal">170</span> cm</div>
+              <label class="block text-sm font-semibold">Weight (kg)</label>
+              <input type="range" id="weightT" min="30" max="200" value="70" class="w-full">
+              <div class="text-right text-sm text-muted"><span id="weightTVal">70</span> kg</label>
+              <label class="block text-sm font-semibold">Age</label>
+              <input type="number" id="ageT" value="25" class="w-full border rounded-lg px-3 py-2">
+              <label class="block text-sm font-semibold">Activity</label>
+              <select id="activity" class="w-full border rounded-lg px-3 py-2">
+                <option value="1.2">Sedentary</option>
+                <option value="1.375">Lightly Active</option>
+                <option value="1.55" selected>Moderately Active</option>
+                <option value="1.725">Very Active</option>
+                <option value="1.9">Extremely Active</option>
+              </select>
+              <button id="calcTdee" class="mt-4 bg-accent text-white rounded-full px-6 py-2 font-bold">Calculate TDEE</button>
+            </div>
+            <div class="text-center">
+              <div class="relative w-48 h-48 mx-auto">
+                <div id="donut" class="w-full h-full rounded-full" style="background:conic-gradient(var(--accent) 0deg 108deg,#3b82f6 108deg 252deg,#10b981 252deg 360deg)"></div>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <div id="tdeeNum" class="text-4xl font-bold text-primary">--</div>
+                  <div class="text-sm mt-1">kcal/day</div>
+                </div>
+              </div>
+              <p class="mt-4 text-sm text-muted">Protein 30% | Carbs 40% | Fat 30%</p>
+              <a href="https://wa.me/918840230973" target="_blank" id="tdeeCta" class="mt-4 inline-block bg-primary text-white rounded-full px-6 py-2 font-semibold hidden">Get Custom Meal Plan</a>
+            </div>
+          </div>
+        </div>
+        <div id="tab-orm" class="tab-content hidden">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+              <label class="block text-sm font-semibold">Weight Lifted (kg)</label>
+              <input type="number" id="liftWeight" value="80" class="w-full border rounded-lg px-3 py-2">
+              <label class="block text-sm font-semibold">Reps</label>
+              <input type="number" id="reps" value="5" class="w-full border rounded-lg px-3 py-2">
+              <label class="block text-sm font-semibold">Exercise</label>
+              <select id="exercise" class="w-full border rounded-lg px-3 py-2">
+                <option>Bench Press</option>
+                <option>Squat</option>
+                <option>Deadlift</option>
+                <option>Overhead Press</option>
+              </select>
+              <button id="calcOrm" class="mt-4 bg-accent text-white rounded-full px-6 py-2 font-bold">Calculate 1RM</button>
+            </div>
+            <div class="text-center">
+              <div class="bg-surface rounded-2xl p-6">
+                <div id="ormNum" class="text-3xl font-bold text-primary">--</div>
+                <div class="text-sm text-muted">Estimated 1RM (kg)</div>
+                <table class="w-full text-left text-sm mt-4">
+                  <thead><tr class="text-muted"><th>Zone</th><th>%1RM</th><th>kg</th></tr></thead>
+                  <tbody class="font-semibold">
+                    <tr><td>Warm-up</td><td>50%</td><td id="z50">--</td></tr>
+                    <tr><td>Hypertrophy</td><td>70%</td><td id="z70">--</td></tr>
+                    <tr><td>Strength</td><td>85%</td><td id="z85">--</td></tr>
+                    <tr><td>Power</td><td>95%</td><td id="z95">--</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <p class="text-xs font-bold tracking-widest text-primary uppercase">About</p>
+        <h2 class="font-heading font-bold text-4xl mt-2">We Opened After Zero Progress Broke Our Hearts</h2>
+        <p class="text-muted leading-relaxed mt-4">We opened Muscle Matrix after watching neighbours grind for years with zero measurable change. Our fix: combine ₹ 15 lakh of Eleiko steel with hospital-grade analytics so effort finally equals result.</p>
+        <p class="text-muted leading-relaxed mt-4">Today, 32 members—students, cops, moms—turn scans into PBs every week. No mirrors-for-selfies fluff; just cold, trackable progress.</p>
+        <blockquote class="border-l-4 border-accent bg-surface rounded-r-xl pl-6 pr-4 py-4 italic text-gray-700 mt-6">"If the data doesn’t move, neither should you."<span class="block text-sm text-muted mt-2">— Aakash Singh, Founder & CPT</span></blockquote>
+        <div class="grid grid-cols-2 gap-4 mt-8">
+          <div class="bg-surface rounded-xl p-6"><div class="font-heading font-black text-primary text-2xl" data-count="1847" data-suffix="">1847</div><div class="text-xs text-muted mt-1">Scans Performed</div></div>
+          <div class="bg-surface rounded-xl p-6"><div class="font-heading font-black text-primary text-2xl" data-count="4.2" data-suffix="kg">4.2 kg</div><div class="text-xs text-muted mt-1">Avg Lean Gain 60 Days</div></div>
+          <div class="bg-surface rounded-xl p-6"><div class="font-heading font-black text-primary text-2xl" data-count="0" data-suffix="">0</div><div class="text-xs text-muted mt-1">Training Injuries</div></div>
+          <div class="bg-surface rounded-xl p-6"><div class="font-heading font-black text-primary text-2xl">₹ 0</div><div class="text-xs text-muted mt-1">Enrolment Fee Right Now</div></div>
+        </div>
+        <a href="https://wa.me/918840230973" target="_blank" class="mt-6 inline-flex items-center gap-2 bg-accent text-white rounded-full px-6 py-3 font-bold hover:scale-105 transition">Chat on WhatsApp <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+      <div class="relative reveal">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=85" alt="About" class="rounded-2xl shadow-3d w-full">
+        <div class="absolute bottom-4 right-4 bg-white rounded-xl p-4 shadow-md flex items-center gap-3">
+          <i data-lucide="star" class="w-6 h-6 text-accent"></i>
+          <div>
+            <div class="font-bold text-primary">4.9/5</div>
+            <div class="text-xs text-muted">32 reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="py-24 bg-gradient-to-br from-primary to-[#05101a] text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="font-heading font-bold text-4xl text-center">Why Cops, Docs & Students Choose Us</h2>
+      <div class="grid md:grid-cols-2 gap-6 mt-12">
+        <div class="tilt-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 hover:bg-white/20 transition-all">
+          <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-2xl">🎯</div>
+          <h3 class="font-bold text-xl mt-4">Every Rep Verified</h3>
+          <p class="text-white/80 mt-2">Live EMG stops ego lifting—grow, don’t guess.</p>
+        </div>
+        <div class="tilt-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 hover:bg-white/20 transition-all">
+          <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-2xl">🕒</div>
+          <h3 class="font-bold text-xl mt-4">30-Min Express Sessions</h3>
+          <p class="text-white/80 mt-2">Science condenses 60-min bro splits into half the time.</p>
+        </div>
+        <div class="tilt-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 hover:bg-white/20 transition-all">
+          <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-2xl">🏆</div>
+          <h3 class="font-bold text-xl mt-4">Eleiko, Not Imitation</h3>
+          <p class="text-white/80 mt-2">Same rigs used at Olympics; feel the difference on your first clean.</p>
+        </div>
+        <div class="tilt-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 hover:bg-white/20 transition-all">
+          <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-2xl">🤝</div>
+          <h3 class="font-bold text-xl mt-4">Cop & Doc Trusted</h3>
+          <p class="text-white/80 mt-2">Police academy & cardiologists train here—safety standards above code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="bg-surface py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="font-heading font-bold text-4xl text-center">Results Speak Louder</h2>
+      <p class="text-muted text-center max-w-xl mx-auto mt-3">32 reviews later, we’re still at 4.9/5. Here’s why:</p>
+      <div class="grid md:grid-cols-3 gap-6 mt-12 overflow-x-auto md:overflow-visible scroll-snap-x md:scroll-snap-none">
+        <div class="tilt-card bg-white rounded-2xl p-8
